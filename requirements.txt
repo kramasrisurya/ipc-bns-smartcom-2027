@@ -1,0 +1,9 @@
+numpy
+scipy
+psutil
+torch
+transformers
+rank-bm25
+scikit-learn
+sentence-transformers
+matplotlib

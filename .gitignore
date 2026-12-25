@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.key
+*.pem
+Saved_Results/
+**/data/
+**/law_*.pdf
+**/law_*.html
+**/legalup_snapshot.html
+*.npz
+*.npy
+*.tmp

@@ -1,0 +1,18 @@
+{
+  "law_bprd.pdf": "ab618cd8e16e5dfe59181eb24b42b3504ea0ed49425315b29a324e1e9f4445f3",
+  "law_ncrb.html": "7d25273c0291f8e2a5cffa7e5ce2992bfff6e8b53b85a021e850384d45a1db8d",
+  "law_statute_1324200.pdf": "c9da896e7a16c481a46235789f74f545b7a9ed7f3a5c8049d0b1b9252c6731f4",
+  "concord.csv": "5f1776af7c900fc473ab1d38cdc262b24cc4950adb1ae38e29fe03d87afade6a",
+  "kaggle-ipc.zip": "7616553eb96dae15d955dd3d5c2027629fef6fac2f6ebad771a8ffe12f739177",
+  "versions": {
+    "rank_bm25": "0.2.2",
+    "numpy": "2.5.3",
+    "scipy": "1.18.1",
+    "torch": "2.14.1",
+    "transformers": "5.19.0",
+    "scikit-learn": "1.9.1",
+    "pymupdf": "2.2",
+    "psutil": "7.2.2"
+  },
+  "runtime": "3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]"
+}

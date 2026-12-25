@@ -1,0 +1,14 @@
+{
+  "legalup": {
+    "url": "https://legalup.in/tools/ipc-to-bns-finder",
+    "license": "CC BY 4.0",
+    "exact_match_rows": 542,
+    "snapshot_sha256": "a3b3ebeafb1d84850a307214e34546651fc2228f5b205001eed5fe85463151ac"
+  },
+  "kaggle": {
+    "metadata_endpoint": "https://www.kaggle.com/api/v1/datasets/view/dev523/indian-penal-code-ipc-sections-information",
+    "title": "Indian Penal Code (IPC) Sections Information",
+    "license": "Apache 2.0",
+    "ref": "dev523/indian-penal-code-ipc-sections-information"
+  }
+}
